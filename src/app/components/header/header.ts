@@ -9,8 +9,8 @@ import { RouterLink } from '@angular/router';
   imports: [PrimaryButton, RouterLink],
   template: ` 
 
-  <div class="bg-amber-50 px-4 py-4 shadow-lg flex items-center sticky top-0 z-5">
-    <img src="icon.png" class="h-10" />
+  <div class="bg-amber-50 px-3 py-4 shadow-lg flex items-center sticky top-0 z-5">
+    <img src="icon.png" class="h-10 pr-2" />
     <button class="text-xl"
       routerLink="/"
     >The Dessert Island</button>
