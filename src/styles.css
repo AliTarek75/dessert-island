@@ -3,7 +3,10 @@ body {
     background-image: url("../public/background.jpg");
     /* background-repeat: no-repeat; */ 
     background-size: cover;
-    height: 100vh;
+}
+
+html, body {
+    height: 100%;
 }
 
 @import 'tailwindcss';
