@@ -7,9 +7,9 @@ import { CartService } from '../../../services/cart-service';
   selector: 'app-listing-card',
   imports: [PrimaryButton],
   template: `
-    <div class=" bg-amber-50 flex rounded-2xl p-4  ">
+    <div class=" bg-amber-50 flex rounded-2xl py-4  ">
 
-      <img class="h-30 md:h-18 object-cover rounded-xl" [src]="listing().item.image" />
+      <img class="h-18 object-cover rounded-xl" [src]="listing().item.image" />
 
       <div class="flex flex-col ml-6 w-full relative">
 

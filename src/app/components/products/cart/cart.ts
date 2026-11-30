@@ -7,7 +7,7 @@ import { PrimaryButton } from '../../primary-button/primary-button';
   selector: 'app-cart',
   imports: [ListingCard, PrimaryButton],
   template: `
-    <div class="flex flex-col my-10 min-w-100 md:w-[70%] w-[80%] mx-auto gap-4 p-4 relative bg-amber-50 shadow-xl rounded-2xl max-h-3/4 ">
+    <div class="flex flex-col my-10 min-w-80 md:w-[70%] w-[80%] mx-auto gap-4 p-4 relative bg-amber-50 shadow-xl rounded-2xl max-h-3/4 ">
 
       <span class="text-3xl border-blue-500 border-b-3 pl-2 pb-2">Your Cart</span>
       
